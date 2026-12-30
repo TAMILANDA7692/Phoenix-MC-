@@ -1,10 +1,10 @@
 {
-  "serverName": "Fill server name here",
-  "serverIp": "example.com",
+  "serverName": "Phoenix MC",
+  "serverIp": "play.Phoenixmc.com",
   "bedrockPort": 19132,
   "bedrockPlayersCanJoin": true, 
   "discordLink": "https://discord.gg/S763GafZPR",
-  "logoPath": "logo.jpg",
+  "logoPath": "frosted_glass_logo_1798620078033.jpg",
   "defaultColour": "red",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
 }
